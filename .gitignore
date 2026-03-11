@@ -11,3 +11,7 @@ wheels/
 
 # Environment variables
 .env
+.venv/
+__pycache__/
+*.pyc
+backend/data/*.json

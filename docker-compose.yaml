@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:15
+    container_name: casino_db
+    restart: always
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: casino_royal
+    ports:
+      - "5432:5432"

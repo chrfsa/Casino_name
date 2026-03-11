@@ -21,7 +21,10 @@ class CasinoGame:
         return conf
 
     def verifier_proposition(self, nb_user):
+        if self.nb_coup_restant <= 0:
+            return {"status": "round_over", "message": "This round is already over."}
         conf = self._config[self.level]
+
         self.nb_coup_restant -= 1
         essais_faits = conf["essais"] - self.nb_coup_restant
         
